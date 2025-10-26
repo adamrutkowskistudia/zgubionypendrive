@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url('https://historyk.eu/wp-content/uploads/2023/09/712a7a0372fc72abed58dc32f76da9a2040bd6b0.png') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.container {
+    display: flex;
+    width: 80%;
+    height: 90%;
+    background-color: darkred;
+    box-shadow: 0 0 10px rgba(0,0,0,0.6);
+    overflow: hidden;
+}
+
+
+.sidebar {
+    width: 25%;
+    background-color: rgba(23, 43, 12, 0.6);
+    color: yellow;
+    padding: 10px;
+}
+
+.content {
+    width: 75%;
+    padding: 20px;
+    background-color: orangered;
+    overflow-y: auto;
+    height: 100%;
+}
+
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    padding: 8px;
+}
+
+.main-link a {
+    background-color: yellow;
+}
+
+.sublinks a {
+    background-color: red;
+}
+
+.sidebar a:hover {
+    background-color: darkred;
+    color: white;
+}
+
+
+.sample-img {
+    width: 100px;
+    display: block;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 8px;
+    text-align: center;
+}
+
+tr:nth-child(odd) {
+    background-color: darkred;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: yellow;
+}
+
+
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    background-color: greenyellow;
+    color: black;
+    padding: 10px 0;
+}
